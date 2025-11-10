@@ -2,7 +2,7 @@
 <html>
     <head>
         <meta charset="utf-8">
-        <title>Potion Book (not what title says)</title>
+        <title>Organic Chemistry</title>
         <style>
             body {
                 background-color: rgb(255, 248, 240);
